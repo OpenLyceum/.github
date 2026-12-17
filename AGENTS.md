@@ -246,7 +246,7 @@ npm run lint && npm run check && npm test && npm run build && npm run test:fuzz:
 | `npm run release` | check + lint + architecture + build + test, then `npm version patch` and push tags |
 | `npm run clean` | Remove `dist/` |
 
-Knip (`check:unused`) runs both default and production modes in a separate CI job.
+Knip (`check:unused`) runs both default and production modes as a step of the CI build job.
 Every SceneryStack simulation and SceneryStackTemplate uses `unused-mode: required`
 (see [Baton/doc/knip-reviewed-baselines.md](https://github.com/OpenLyceum/Baton/blob/main/doc/knip-reviewed-baselines.md)).
 The shared `knip.json` enables entry-export checks, circular-dependency reporting
@@ -291,8 +291,9 @@ On push/PR to `main`: `npm ci`, a security audit of direct dependencies, `npm ru
 `npm run check`, `npm test`, `npm run build`, plus Baton's compliance check, dependency review
 and CodeQL. Compliance requires the shared architecture config, fixtures and commands to match
 the template. The general template-drift check is advisory. Callers also pass `run-architecture: true`
-and `unused-mode: required` so the reusable workflow runs dependency-cruiser and the separate
-Knip job (both default and production modes). Baton's weekly `fleet-health` additionally runs
+and `unused-mode: required` so the reusable workflow runs dependency-cruiser and the Knip step
+in the build job (both default and production modes). The `ci` and `compliance` caller jobs skip
+the weekly `schedule` run on private repos, which bill Actions minutes. Baton's weekly `fleet-health` additionally runs
 `npm run test:fuzz:quick` for every sim. The required-Knip baseline roster lives in
 [Baton/doc/knip-reviewed-baselines.md](https://github.com/OpenLyceum/Baton/blob/main/doc/knip-reviewed-baselines.md).
 
