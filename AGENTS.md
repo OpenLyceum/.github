@@ -166,6 +166,9 @@ Models implement `step(dt)` and `reset()`. Views update from model properties vi
 ### Internationalization
 
 Add keys to `strings_en.json` and **every** locale file. Expose via `StringManager` getters. TypeScript errors if locales diverge — intentional.
+JSON order is `title`, `screens`, domain groups, `a11y`, `preferences`; getters are `get<Group>Strings()`;
+fill `{{placeholders}}` with `PatternStringProperty` or `StringUtils.fillIn`, never `String.replace`. Full layout:
+[Baton/CONVENTIONS.md §4](https://github.com/OpenLyceum/Baton/blob/main/CONVENTIONS.md#4-internationalization).
 
 ### Keyboard-help dialog
 
@@ -217,8 +220,8 @@ Three required layers:
 2. **Screen summary** — each `ScreenView` registers a `*ScreenSummaryContent` via the `screenSummaryContent` option, with a live `currentDetailsContent`.
 3. **Keyboard** — deterministic traversal order via a wrapper `Node`'s `pdomOrder` (`ScreenView` throws if you set `pdomOrder` on itself), `KeyboardDragListener`/`KeyboardListener` on draggable objects, and a `*KeyboardHelpContent`.
 
-Add a11y strings under an `a11y` key in every locale JSON and expose them via
-`StringManager.getA11yStrings()`. Voicing/sonification is a later phase.
+Add a11y strings under `a11y.<screenKey>` (one group per `screens` key) in every locale JSON and expose
+them via `StringManager.getA11yStrings()` (whole tree) and `get<Screen>A11yStrings()`. Voicing/sonification is a later phase.
 
 ## Common commands
 
