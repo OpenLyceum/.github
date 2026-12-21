@@ -9,8 +9,8 @@ repositories listed in [structure/repos.json](https://github.com/OpenLyceum/Bato
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Instead, use [GitHub Security Advisories](https://github.com/advisories) on the
-affected repository:
+Instead, use [private vulnerability reporting](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability)
+on the affected repository:
 
 1. Open the repository on GitHub.
 2. Go to **Security** → **Report a vulnerability**.

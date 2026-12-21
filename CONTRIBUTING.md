@@ -34,7 +34,7 @@ Use the repository pull request template when available. Include:
 
 ## Reporting bugs
 
-Open a [bug report issue](https://github.com/OpenLyceum/.github/issues/new/choose) in the affected simulation repository, or use the **Bug report** template if available.
+Open an issue in the affected simulation repository using the **Bug report** template.
 
 ## Feature requests
 

@@ -43,10 +43,12 @@ These live in the [orchestration repository](https://github.com/OpenLyceum/Baton
   `uses: OpenLyceum/Baton/.github/workflows/ci.yml@main`
 - Compliance audit (`shared-compliance-check.yml`) enforcing the six-section README outline
 - Repository catalog (`structure/repos.json`) and the `scripts/` tooling that reads it
-- Dependabot templates (`config/`) and the GitHub Pages landing page (`pages.yml` + `docs/`)
+- Dependabot templates (`config/`) and the simulation catalog site at
+  [www.openlyceum.com](https://www.openlyceum.com/) (`pages.yml` + `docs/`)
 - Fleet conventions (`CONVENTIONS.md`, `ACCESSIBILITY.md`) and SceneryStack AI reference docs (`skills/`)
 
 See that repository's README for usage.
 
 The old org Pages URL ([openlyceum.github.io/.github](https://openlyceum.github.io/.github/))
-redirects to the canonical [simulation index](https://openlyceum.github.io/Baton/).
+redirects to the canonical [simulation index](https://www.openlyceum.com/). That redirect stub is
+[`docs/index.html`](docs/index.html), deployed by [`.github/workflows/pages.yml`](.github/workflows/pages.yml).

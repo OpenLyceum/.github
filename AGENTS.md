@@ -221,7 +221,9 @@ Three required layers:
 3. **Keyboard** — deterministic traversal order via a wrapper `Node`'s `pdomOrder` (`ScreenView` throws if you set `pdomOrder` on itself), `KeyboardDragListener`/`KeyboardListener` on draggable objects, and a `*KeyboardHelpContent`.
 
 Add a11y strings under `a11y.<screenKey>` (one group per `screens` key) in every locale JSON and expose
-them via `StringManager.getA11yStrings()` (whole tree) and `get<Screen>A11yStrings()`. Voicing/sonification is a later phase.
+them via `StringManager.getA11yStrings()` (whole tree) and `get<Screen>A11yStrings()`. Voicing and sound are
+optional opt-ins, set the same way in `init.ts` and the `PreferencesModel`; see the
+[feature-flag table](https://github.com/OpenLyceum/Baton/blob/main/ACCESSIBILITY.md#feature-flags-the-same-in-every-sim).
 
 ## Common commands
 
@@ -297,7 +299,7 @@ the template. The general template-drift check is advisory. Callers also pass `r
 and `unused-mode: required` so the reusable workflow runs dependency-cruiser and the Knip step
 in the build job (both default and production modes). The `ci` and `compliance` caller jobs skip
 the weekly `schedule` run on private repos, which bill Actions minutes. Baton's weekly `fleet-health` additionally runs
-`npm run test:fuzz:quick` for every sim. The required-Knip baseline roster lives in
+`npm run test:fuzz:quick` for every active sim. The required-Knip baseline roster lives in
 [Baton/doc/knip-reviewed-baselines.md](https://github.com/OpenLyceum/Baton/blob/main/doc/knip-reviewed-baselines.md).
 
 Each sim's `.github/workflows/deploy.yml` calls the reusable Pages deploy and must allow
