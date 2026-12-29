@@ -176,6 +176,30 @@ Wire the navigation-bar `?` dialog through each **Screen** (`createKeyboardHelpN
 in `main.ts`/`init.ts`. Full pattern, stubs to avoid, and HotkeyData sharing:
 [`scenerystack-keyboard-help-dialog`](https://github.com/OpenLyceum/Baton/blob/main/skills/scenerystack-keyboard-help-dialog/SKILL.md).
 
+### Bugs that lint, types and tests don't catch
+
+These keep coming back in reviews. Check each one that applies before you call a view finished,
+even in a one-function change:
+
+- **Every action a student takes says its result.** A button whose effect is only visible (Zero, Clear, Check,
+  Jump, Next) needs `addAccessibleContextResponse`. Speak on every press, after all derived state has updated, and
+  only claim what really happened: nothing changed means no "added" message.
+- **Reset All restores every control on the screen**, including view-only state that `model.reset()` doesn't reach.
+  Don't bind an on-screen checkbox straight to a Preferences Property: give the screen its own Property that starts
+  from the preference, and have Reset All set it back to the preference's value. Never reset the preference itself.
+- **SceneryStack names both step buttons "Step Forward".** Give the step-back button its own `accessibleName`
+  whenever `includeStepBackwardButton` is on.
+- **Set `shiftKeyboardStep` whenever you set `keyboardStep`.** Its default is 1/100 of the range, which can be
+  coarser than your step or off its grid. Shift must be finer, or equal if there is nothing finer.
+- **A drag's `end` also runs when the drag is cancelled or interrupted** (`event` is `null`, or
+  `listener.interrupted` is true). Don't drop, place or commit the object then; put it back.
+- **Text built from strings must list every string it reads as a dependency**, including names looked up by
+  id inside helpers. A locale change can update the format string before the name. Leave a result displayed,
+  switch through two translations without changing the model, and compare with a fresh view in each language.
+- **A `CanvasNode` doesn't follow colours by itself.** Link each colour Property it paints with to `invalidatePaint()`.
+
+`node ../Baton/scripts/check-skill-conformance.mjs <Sim>` (from the sim) finds the ones a script can see.
+
 ## SceneryStack module paths
 
 ```
