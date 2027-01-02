@@ -12,7 +12,7 @@
 
 Open-source [SceneryStack](https://scenerystack.org/) simulations, with shared CI, docs, and accessibility across the fleet.
 
-[**Browse all 106 simulations →**](https://www.openlyceum.com/)
+[**Browse all 107 simulations →**](https://www.openlyceum.com/)
 &nbsp;·&nbsp;
 [Clone the workspace](https://github.com/OpenLyceum/OpenLyceum)
 &nbsp;·&nbsp;
@@ -20,7 +20,7 @@ Open-source [SceneryStack](https://scenerystack.org/) simulations, with shared C
 
 <br />
 
-![106 simulations](https://img.shields.io/badge/106-simulations-0f2744?style=flat-square)
+![107 simulations](https://img.shields.io/badge/107-simulations-0f2744?style=flat-square)
 ![SceneryStack](https://img.shields.io/badge/SceneryStack-TypeScript-1a4a7a?style=flat-square)
 ![Vite](https://img.shields.io/badge/build-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![License](https://img.shields.io/badge/license-AGPL--3.0-2d6a4f?style=flat-square)
@@ -39,7 +39,7 @@ Open-source [SceneryStack](https://scenerystack.org/) simulations, with shared C
 
 ## Explore
 
-- **Physics:** [Optics Lab](https://openlyceum.github.io/OpticsLab/) · [Track Lab](https://openlyceum.github.io/TrackLab/) · [Doppler Effect](https://openlyceum.github.io/DopplerEffect/) · [Qubit Sketch](https://openlyceum.github.io/QubitSketch/) · [Special Relativity](https://openlyceum.github.io/SpecialRelativity/) · [AC Phasor](https://openlyceum.github.io/ACPhasor/) · [Lock-In Amplifier](https://openlyceum.github.io/LockInAmplifier/) · [Rolling Without Slipping](https://openlyceum.github.io/RollingWithoutSlipping/) · [Entropy and Microstates](https://openlyceum.github.io/EntropyAndMicrostates/) · [Sampling and Aliasing](https://openlyceum.github.io/SamplingAndAliasing/) · [Gauss's Law](https://openlyceum.github.io/GaussLaw/) · [Computed Tomography](https://openlyceum.github.io/ComputedTomography/) · [Brachistochrone](https://openlyceum.github.io/Brachistochrone/) · [Non-Inertial Reference Frames](https://openlyceum.github.io/NonInertialReferenceFrames/) · [Ising Model](https://openlyceum.github.io/IsingModel/) · [PID Controller](https://openlyceum.github.io/PIDController/) · [Millikan Oil Drop](https://openlyceum.github.io/MillikanOilDrop/) · [Transmission Lines](https://openlyceum.github.io/TransmissionLines/) · [Bell's Inequality](https://openlyceum.github.io/BellInequality/)
+- **Physics:** [Optics Lab](https://openlyceum.github.io/OpticsLab/) · [Track Lab](https://openlyceum.github.io/TrackLab/) · [Doppler Effect](https://openlyceum.github.io/DopplerEffect/) · [Qubit Sketch](https://openlyceum.github.io/QubitSketch/) · [Special Relativity](https://openlyceum.github.io/SpecialRelativity/) · [AC Phasor](https://openlyceum.github.io/ACPhasor/) · [Lock-In Amplifier](https://openlyceum.github.io/LockInAmplifier/) · [Rolling Without Slipping](https://openlyceum.github.io/RollingWithoutSlipping/) · [Entropy and Microstates](https://openlyceum.github.io/EntropyAndMicrostates/) · [Sampling and Aliasing](https://openlyceum.github.io/SamplingAndAliasing/) · [Gauss's Law](https://openlyceum.github.io/GaussLaw/) · [Computed Tomography](https://openlyceum.github.io/ComputedTomography/) · [Brachistochrone](https://openlyceum.github.io/Brachistochrone/) · [Non-Inertial Reference Frames](https://openlyceum.github.io/NonInertialReferenceFrames/) · [Ising Model](https://openlyceum.github.io/IsingModel/) · [PID Controller](https://openlyceum.github.io/PIDController/) · [Millikan Oil Drop](https://openlyceum.github.io/MillikanOilDrop/) · [Transmission Lines](https://openlyceum.github.io/TransmissionLines/) · [Bell's Inequality](https://openlyceum.github.io/BellInequality/) · [Hall Effect](https://openlyceum.github.io/HallEffect/)
 - **Astronomy:** [Zenith](https://openlyceum.github.io/Zenith/) · [Transit Hunter](https://openlyceum.github.io/TransitHunter/) · [HR Diagram](https://openlyceum.github.io/HRDiagram/) · [Stellar Wobble](https://openlyceum.github.io/StellarWobble/) · [Habitability Lab](https://openlyceum.github.io/HabitabilityLab/) · [Galaxy Rotation Curves](https://openlyceum.github.io/GalaxyRotationCurves/)
 - **Chemistry:** [Titration Lab](https://openlyceum.github.io/TitrationLab/) · [MolScope](https://openlyceum.github.io/MolScope/) · [Lewis Structures](https://openlyceum.github.io/LewisStructures/) · [Electron Configuration](https://openlyceum.github.io/ElectronConfiguration/) · [Spectroscopy Lab](https://openlyceum.github.io/SpectroscopyLab/) · [Stereochemistry](https://openlyceum.github.io/Stereochemistry/)
 - **Earth science:** [Plate Tectonics](https://openlyceum.github.io/PlateTectonics/)
