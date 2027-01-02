@@ -12,7 +12,7 @@
 
 Open-source [SceneryStack](https://scenerystack.org/) simulations, with shared CI, docs, and accessibility across the fleet.
 
-[**Browse all 104 simulations →**](https://www.openlyceum.com/)
+[**Browse all 105 simulations →**](https://www.openlyceum.com/)
 &nbsp;·&nbsp;
 [Clone the workspace](https://github.com/OpenLyceum/OpenLyceum)
 &nbsp;·&nbsp;
@@ -20,7 +20,7 @@ Open-source [SceneryStack](https://scenerystack.org/) simulations, with shared C
 
 <br />
 
-![104 simulations](https://img.shields.io/badge/104-simulations-0f2744?style=flat-square)
+![105 simulations](https://img.shields.io/badge/105-simulations-0f2744?style=flat-square)
 ![SceneryStack](https://img.shields.io/badge/SceneryStack-TypeScript-1a4a7a?style=flat-square)
 ![Vite](https://img.shields.io/badge/build-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![License](https://img.shields.io/badge/license-AGPL--3.0-2d6a4f?style=flat-square)
@@ -43,6 +43,7 @@ Open-source [SceneryStack](https://scenerystack.org/) simulations, with shared C
 - **Astronomy:** [Zenith](https://openlyceum.github.io/Zenith/) · [Transit Hunter](https://openlyceum.github.io/TransitHunter/) · [HR Diagram](https://openlyceum.github.io/HRDiagram/) · [Stellar Wobble](https://openlyceum.github.io/StellarWobble/) · [Habitability Lab](https://openlyceum.github.io/HabitabilityLab/) · [Galaxy Rotation Curves](https://openlyceum.github.io/GalaxyRotationCurves/)
 - **Chemistry:** [Titration Lab](https://openlyceum.github.io/TitrationLab/) · [MolScope](https://openlyceum.github.io/MolScope/) · [Lewis Structures](https://openlyceum.github.io/LewisStructures/) · [Electron Configuration](https://openlyceum.github.io/ElectronConfiguration/) · [Spectroscopy Lab](https://openlyceum.github.io/SpectroscopyLab/) · [Stereochemistry](https://openlyceum.github.io/Stereochemistry/)
 - **Earth science:** [Plate Tectonics](https://openlyceum.github.io/PlateTectonics/)
+- **Mathematics:** [Taylor Series](https://openlyceum.github.io/TaylorSeries/)
 
 Every simulation, with screenshots and descriptions, is in the [**catalog**](https://www.openlyceum.com/).
 
